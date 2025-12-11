@@ -86,13 +86,13 @@ h6 {
 }
 
 a {
-  color: #31aff5;
+  color: #B30000;
   transition: all 0.3s ease-in-out;
 }
 
 a:hover,
 a:focus {
-  color: #30a7e9;
+  color: #800101;
   text-decoration: none;
 }
 
@@ -118,7 +118,7 @@ strong { font-weight: 700; }
    ========================================================================== */ 
    
 .hero-section {
-  background: url(../img/bg-hero.jpg) center center no-repeat;
+  background: url(../img/WhatsApp\ Image\ 2025-12-11\ at\ 16.30.12.jpeg) center center no-repeat;
   background-size: cover;
   position: relative;
   image-rendering: -moz-crisp-edges;
@@ -168,7 +168,7 @@ strong { font-weight: 700; }
   font-size: 14px;
   text-align: center;
   text-decoration: none;
-  background-color: #31aff5;
+  background-color: #B30000;
   line-height: 1.5;
   border: none;
   border-radius: 4px;
@@ -180,7 +180,7 @@ strong { font-weight: 700; }
 
 .btn:hover {
   color: #fff;
-  background-color: #30a7e9;
+  background-color: #800101;
 }
 
 .btn:active,
@@ -189,7 +189,7 @@ strong { font-weight: 700; }
 .btn:active:focus {
   color: #fff;
   outline: none;
-  background-color: #30a7e9;
+  background-color: #5c0000;
 }
 
 .btn:active { opacity: .8; }
@@ -302,19 +302,19 @@ strong { font-weight: 700; }
 .navbar-nav .active .fa-times:hover,
 .navbar-nav .active .fa-times:active,
 .navbar-nav .active .fa-times:focus {
-  color: #31aff5;
+  color: #B30000;
   background-color: transparent;
 }
 
 .affix .navbar-nav > li > a.btn-nav {
-  background: #31aff5;
+  background: #B30000;
   color: #fff;
 }
 
 .navbar-default.affix .navbar-nav > li > .btn-nav:hover,
 .navbar-default.affix .navbar-nav > li > .btn-nav:active,
 .navbar-default.affix .navbar-nav > li > .btn-nav:focus {
-  background: #30a7e9;
+  background: #800101;
   color: #fff;
 }
 
@@ -431,97 +431,6 @@ strong { font-weight: 700; }
 }
 }
 
-/* ==========================================================================
-   5.How it works
-   ========================================================================== */
-   
-.how-it-works .row:not(:last-child) { margin-bottom: 3em; }
-
-.step-number {
-  width: 68px;
-  height: 68px;
-  background: #31aff5;
-  border-radius: 50%;
-  color: #fff;
-  font-size: 24px;
-  font-weight: 700;
-  position: relative;
-  margin: auto;
-}
-
-.step-number span {
-  position: absolute;
-  left: 50%;
-  top: 50%;
-  bottom: auto;
-  right: auto;
-  -webkit-transform: translateX(-50%) translateY(-50%);
-  transform: translateX(-50%) translateY(-50%);
-}
-
-.how-it-works .col-md-11 img { margin-bottom: 1.5em; }
-
-.how-it-works h4 { font-size: 24px; }
-
-/* ==========================================================================
-   6. Features
-   ========================================================================== */
-
-.how-it-works .col-md-11,
-.video-intro,
-.features,
-.feature-list,
-.faq-list,
-.about-us-into,
-.app-download h2,
-.app-store-btn,
-.site-footer,
-.copyright-terms,
-.features-cta { text-align: center; }
-
-.section-header { margin-bottom: 3em; }
-
-.section-header h2 {
-  font-size: 30px;
-  margin-top: 0;
-}
-
-.section-header h3 {
-  font-size: 20px;
-  color: #6b777c;
-  margin-bottom: 0;
-}
-
-.features .col-md-4 { overflow-y: hidden; }
-
-.features div[class="col-sm-4"] img,
-.feature-list img,
-.feature-cta-list img {
-  width: 55px;
-  height: 55px;
-}
-
-.features h4 {
-  font-size: 16px;
-  text-transform: uppercase;
-  font-weight: 600;
-  margin-top: 24px;
-  letter-spacing: .5px;
-}
-
-.features .row-margin > .row,
-.features .row-margin > .row > [class^="col-"],
-.about-us-into .row > [class^="col-"] { margin-bottom: 1.5em; }
-
-.features .row-margin > .row:last-child,
-.features .row-margin > .row > [class^="col-"]:last-child,
-.feature-list [class^="col-"]:last-child,
-.pricing .row > div[class^="col-"]:last-child,
-.clients-list [class^="col-"]:nth-last-child(1),
-.product-statistics [class^="col-"]:last-child,
-.about-us-into .row > [class^="col-"]:last-child { margin-bottom: 0; }
-
-.features .col-md-7 .section-spacing { padding: 3em 0 4.5em; }
 
 /* ==========================================================================
    7. video intro
@@ -557,14 +466,14 @@ strong { font-weight: 700; }
   width: 81px;
   height: 81px;
   line-height: 90px;
-  background-color: rgba(49, 175, 245, 0.90);
+  background-color: #b30000d3;
   display: inline-block;
   text-align: center;
   border-radius: 50%;
   transition: all .8s ease;
 }
 
-.play-btn:hover { background-color: rgba(49, 175, 245, 0.68); }
+.play-btn:hover { background-color: #800101d3; }
 
 .play-btn i {
   color: #fff;
@@ -624,7 +533,7 @@ strong { font-weight: 700; }
 .center-block[class^="col-"] { float: none; }
 
 .user-reviews,
-.cta-footer { background-color: #31aff5; }
+.cta-footer { background-color: #B30000 }
 
 blockquote {
   padding: 0;
@@ -717,193 +626,6 @@ blockquote cite i { font-weight: 400; }
 .learn-more-link:hover i {
   -webkit-transform: translateX(12px);
   transform: translateX(12px);
-}
-
-/* ==========================================================================
-   10.cta
-   ========================================================================== */
-
-
-
-.cta h2 {
-  font-size: 32px;
-  margin: 0 0 36px;
-  line-height: 1.6;
-}
-
-.cta h2 em {
-  color: #31aff5;
-  border-bottom: 3px solid #31aff5;
-}
-
-.cta h2 em,
-.cta-footer h2 em {
-  font-style: normal;
-  text-transform: uppercase;
-  letter-spacing: .5px;
-}
-
-.cta .btn {
-  background: transparent;
-  border: 2px solid #31aff5;
-  color: #091d25;
-}
-
-.cta .btn:hover,
-.cta .btn:active,
-.cta .btn:focus,
-.cta .btn:active:hover,
-.cta .btn:active:focus {
-  background: #31aff5;
-  color: #fff;
-}
-
-/* ==========================================================================
-   11.New feature
-   ========================================================================== */
-   
-.new-feature h2 {
-  margin: 0 0 24px;
-  font-size: 30px;
-}
-
-.new-feature h3 {
-  font-size: 15px;
-  text-transform: uppercase;
-  font-weight: 600;
-  letter-spacing: .5px;
-}
-
-.new-feature .col-md-7 p { font-size: 18px; }
-
-.new-feature-img { margin: 3em 0; }
-
-.feature-list [class^="col-"] { margin-bottom: 1.5em; }
-
-.new-feature-img { position: relative; }
-
-.pointer {
-  width: 30px;
-  height: 30px;
-  background: #31aff5;
-  font-size: 16px;
-  cursor: pointer;
-  color: #fff;
-  display: block;
-  position: absolute;
-  border-radius: 50%;
-  box-shadow: 0 0 10px rgba(0, 0, 0, 0.3), inset 0 1px 0 rgba(255, 255, 255, 0.3);
-}
-
-.pointer::after {
-  content: '';
-  position: absolute;
-  z-index: 1;
-  width: 100%;
-  height: 100%;
-  top: 0;
-  left: 0;
-  border-radius: 50%;
-  background-color: transparent;
-  -webkit-animation: pulse 2s infinite;
-  animation: pulse 2s infinite;
-  display: block;
-}
- @-webkit-keyframes pulse {
- 0% {
- -webkit-transform: scale(1);
- transform: scale(1);
- box-shadow: inset 0 0 1px 1px rgba(49,175,245,0.8);
-}
- 50% {
- box-shadow: inset 0 0 1px 1px rgba(49,175,245,0.8);
-}
- 100% {
- -webkit-transform: scale(1.6);
- transform: scale(1.6);
- box-shadow: inset 0 0 1px 1px rgba(49, 175, 245, 0);
-}
-}
- @keyframes pulse {
- 0% {
- -webkit-transform: scale(1);
- transform: scale(1);
- box-shadow: inset 0 0 1px 1px rgba(49,175,245,0.8);
-}
- 50% {
- box-shadow: inset 0 0 1px 1px rgba(49,175,245,0.8);
-}
- 100% {
- -webkit-transform: scale(1.6);
- transform: scale(1.6);
- box-shadow: inset 0 0 1px 1px rgba(49, 175, 245, 0);
-}
-}
-
-.pointer:hover,
-.pointer:focus { color: #fff; }
-
-.plus,
-.minus {
-  width: 30px;
-  height: 30px;
-  display: block;
-  position: absolute;
-  top: 0;
-  left: 0;
-  line-height: 32px;
-  text-align: center;
-  transition: .3s all ease-out;
-}
-
-.plus {
-  opacity: 1;
-  -webkit-transform: rotate(0deg);
-  transform: rotate(0deg);
-}
-
-.pointer:hover .plus {
-  opacity: 0;
-  -webkit-transform: rotate(90deg);
-  transform: rotate(90deg);
-}
-
-.minus {
-  opacity: 0;
-  -webkit-transform: rotate(-90deg);
-  transform: rotate(-90deg);
-}
-
-.pointer:hover .minus {
-  opacity: 1;
-  -webkit-transform: rotate(0deg);
-  transform: rotate(0deg);
-}
-
-.popover {
-  border: none;
-  font-family: 'Open Sans', sans-serif;
-  line-height: 1.6;
-  font-size: 15px;
-  z-index: 800;
-}
-
-.popover .popover-title {
-  text-transform: none;
-  font-size: 16px;
-  font-weight: 400;
-  letter-spacing: 0;
-  margin: 0;
-}
-
-.pointer-1 {
-  top: 20%;
-  left: 30%;
-}
-
-.pointer-2 {
-  top: 60%;
-  right: 20%;
 }
 
 /* ==========================================================================
@@ -1251,107 +973,6 @@ blockquote cite i { font-weight: 400; }
   height: 120px;
 }
 
-/* ==========================================================================
-  18.Product statistics
-   ========================================================================== */
-   
-
-
-.product-statistics [class^="col-"] { margin-bottom: 2.25em; }
-
-.product-statistics i {
-  font-size: 40px;
-  color: #31aff5;
-  transition: all .3s ease;
-}
-
-.product-statistics i:hover {
-  -webkit-transform: translateY(-2px);
-  transform: translateY(-2px);
-}
-
-.product-statistics h3 {
-  margin: 12px 0 0;
-  font-weight: 600;
-  font-size: 28px;
-}
-
-.statistics-achieved {
-  text-transform: uppercase;
-  display: block;
-  font-size: 14px;
-  color: #848e92;
-  padding-top: 6px;
-  letter-spacing: .5px;
-}
-
-/* ==========================================================================
-   19.Video tour
-   ========================================================================== */
-   
-.video-tour {
-  background: url(../img/bg-video-tour.jpg) center center no-repeat;
-  background-size: cover;
-  position: relative;
-  image-rendering: -moz-crisp-edges;
-  image-rendering: -o-crisp-edges;
-  image-rendering: crisp-edges;
-  image-rendering: pixelated;
-  -ms-interpolation-mode: nearest-neighbor;
-  height: 330px;
-  overflow: hidden;
-  -webkit-perspective: 1000;
-  perspective: 1000;
-}
-
-.video-tour::before { background: rgba(0, 0, 0, 0.3); }
-
-.video-tour h2 {
-  margin: 0;
-  color: #fff;
-  position: absolute;
-  left: 0;
-  right: 0;
-  top: 50%;
-  -webkit-transform: translateY(-50%);
-  transform: translateY(-50%);
-}
-
-.video-tour h2 em {
-  font-weight: 800;
-  font-size: 30px;
-  font-style: normal;
-}
-
-.video-tour h2 span {
-  font-size: 24px;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: .5px;
-  vertical-align: middle;
-}
-
-.video-tour h2 em,
-.video-tour h2 span { display: block; }
-
-.video-tour .play-btn {
-  font-size: 16px;
-  margin: 24px 0;
-  vertical-align: middle;
-}
-
-.video-bg {
-  position: absolute;
-  right: 0;
-  bottom: 0;
-  min-width: 100%;
-  min-height: 100%;
-  width: auto;
-  height: auto;
-  z-index: -1;
-  max-width: 100%;
-  display: none;
-}
 
 /* ==========================================================================
     20.About us
